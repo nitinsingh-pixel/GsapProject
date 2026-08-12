@@ -82,7 +82,7 @@ const Skills = () => {
         });
 
 
-        // SKILL ITEMS STAGGER
+      
         cards.forEach((card) => {
 
             const items = card.querySelectorAll(".skill-item");
