@@ -182,7 +182,7 @@ const Hero = () => {
                 className="flex flex-wrap items-center gap-3"
               >
                 <a
-                  href="#work"
+                  href="#projects"
                   className="heroBtn group flex items-center gap-3 rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-black transition-all duration-300 hover:bg-violet-500 hover:text-white"
                 >
                   View my work
